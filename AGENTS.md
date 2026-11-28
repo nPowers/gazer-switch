@@ -2,6 +2,22 @@
 
 DOMAIN: infrastructure
 
+
+## Registry
+This project is `gazer-switch` in [`nPowers/_registry`](https://github.com/nPowers/_registry) (`projects.yaml`, current as of `_registry` @ `14240e1`). Canonical path: omitted here because this GitHub repo is public (it is recorded in the private `_registry`). GitHub: `nPowers/gazer-switch`. Linear: UNKNOWN. Fleet rules: the global `AGENTS.md` in your local code root.
+
+<!-- FIRST-RUN: UI PROJECT SETUP (remove this block once done) -->
+## First run: add this project to the Claude and Codex desktop apps
+Do this in the desktop apps (UI), not the CLI.
+1. Check whether this project is already listed. In **Claude Desktop**, look at the Code tab's folder list. In the **Codex app**, look at the sidebar's project list.
+2. If it is missing, add it:
+   - Claude Desktop: Code tab, then new session, then choose the folder of your local clone of `nPowers/gazer-switch`.
+   - Codex app: Add project / Open the folder of your local clone of `nPowers/gazer-switch`. You can also run `codex app` with that folder path.
+   - Use project name `gazer-switch`, GitHub repo `nPowers/gazer-switch`, and these instructions: read `AGENTS.md` in this folder first, and the global `AGENTS.md` in your local code root for the fleet rules.
+3. Confirm it shows up in both apps.
+4. Delete this whole block (from FIRST-RUN to END FIRST-RUN) in a small PR into `dev` titled `chore: remove first-run UI setup block`. Say which apps you added it to.
+<!-- END FIRST-RUN -->
+
 Gazer is a Windows utility that watches a webcam for a head turn and sends a short RS-232 command to a USB KVM switch. It is written for 64-bit Python 3.12 or 3.13.
 
 ## Safety
@@ -29,3 +45,5 @@ Do not commit `.venv/`, `__pycache__/`, `logs/`, or log files such as `.tray.log
 ## Documentation
 
 Keep the README hardware affiliate links and the Amazon Associate disclosure line unchanged unless the owner asks you to update them.
+
+Last updated by: Grok Bot (Builder) | docs/phase8-docs-wave-2026-11-27 | 2026-11-27 9:14 PM ET | no AGT case
