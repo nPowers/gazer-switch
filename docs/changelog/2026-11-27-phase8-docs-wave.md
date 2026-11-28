@@ -3,7 +3,7 @@ Agent: Grok Bot (Builder)
 Branch: docs/phase8-docs-wave-2026-11-27
 PR/AGT-id: PR pending · no AGT case
 Date (ET): 2026-11-27 9:14 PM ET
-Public: false
+Public: true
 ---
 
 # Phase 8 docs wave: PROJECT.md, STATUS, first-run UI setup
