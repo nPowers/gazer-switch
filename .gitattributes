@@ -1,0 +1,7 @@
+# Keep text files LF in the repo and on checkout (AGT-477). eol=lf overrides core.autocrlf,
+# so Windows editors and agents cannot reintroduce CRLF.
+* text=auto eol=lf
+
+# Windows batch files already committed with CRLF keep it.
+*.bat text eol=crlf
+*.cmd text eol=crlf
