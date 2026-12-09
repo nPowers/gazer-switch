@@ -2,6 +2,6 @@
 # so Windows editors and agents cannot reintroduce CRLF.
 * text=auto eol=lf
 
-# Windows batch files already committed with CRLF keep it.
+# Batch files are stored as LF in git; *.bat/*.cmd eol=crlf checks them out with CRLF on disk.
 *.bat text eol=crlf
 *.cmd text eol=crlf
