@@ -18,5 +18,5 @@
 
 ## Session log
 ### 2026-11-27 — Phase 8 docs wave
-- **Changed:** Added or updated `PROJECT.md` from `_registry` @ 14240e1 plus this repo. Added a registry pointer and first-run UI block to `AGENTS.md`. Added `docs/STATUS.md`. No `.env` file. Local config is `config.json`.
+- **Changed:** Added or updated `PROJECT.md` from `_registry` `projects.yaml` plus this repo. Added a registry pointer and first-run UI block to `AGENTS.md`. Added `docs/STATUS.md`. No `.env` file. Local config is `config.json`.
 - **Next:** first-run UI setup, then remove the first-run block.
