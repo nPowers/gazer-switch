@@ -1,4 +1,4 @@
-<!-- Identity only, from _registry projects.yaml @ 14240e1 (nPowers/_registry#6) + this repo (read 2026-11-27 9:14 PM ET). Current state lives in the newest real HuginnLM bag, not here. UNVERIFIED = not confirmed in the repo or registry. -->
+<!-- Identity only, from _registry projects.yaml (nPowers/_registry#6; live entry: `$CODE_ROOT/_registry/projects.yaml`) + this repo (read 2026-11-27 9:14 PM ET). Current state lives in the newest real HuginnLM bag, not here. UNVERIFIED = not confirmed in the repo or registry. -->
 # Gazer (gazer-switch)
 Windows utility that watches a webcam for a head turn and sends an RS-232 command to a USB KVM switch so keyboard and mouse follow the monitor you look toward. It runs locally, does not record video, and has no cloud account.
 
@@ -18,7 +18,7 @@ Windows utility that watches a webcam for a head turn and sends an RS-232 comman
 feature branch -> PR into `dev` -> later promote `dev` to `main` (Neil). Only Gatekeeper merges into `dev` when that rule is in force for the repo; otherwise follow the in-repo merge rule if one exists, and never merge unless the user says so.
 
 ## Environments
-No staging or production URLs are recorded for this repo in `_registry` `projects.yaml` @ `14240e1` or in a wrangler/deploy doc checked for this wave. Treat live URLs as TODO unless a file in this repo states them.
+No staging or production URLs are recorded for this repo in `_registry` `projects.yaml` or in a wrangler/deploy doc checked for this wave. Treat live URLs as TODO unless a file in this repo states them.
 
 Agents never deploy.
 
